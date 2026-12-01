@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>payment</h1>
+    <label>employees:</label>
+    <input type="number" id="employ">
+    <br><br>
+
+    <label>enter working hours:</label>
+    <input type="number" id="time">
+    <br><br>
+    <label >payment per hour:</label>
+    <input type="number" id="money">
+
+    <button onclick="calculate()">payment per hr</button>
+    <button id="result">show result</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function calculate() {
+
+            let a = Number(document.getElementById("employ").value);
+
+            let b = Number(document.getElementById("time").value);
+
+            let c = Number(document.getElementById("money").value);
+
+            
+
+            document.getElementById("result").innerHTML =a*b*c;ss
+                
+        }
+    </script>
+
+</body>
+</html>
+    
+</body>
+</html>

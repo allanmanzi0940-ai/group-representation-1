@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    
+       
+
+    <input type="number" id="num1" placeholder="total tip by client">
+
+    <select id="operator">
+        
+        <option value="/">/</option>
+    </select>
+
+    <input type="number" id="num2" placeholder="number of employees">
+
+    <button onclick="calculate()">click here to see tip</button>
+
+    <h2 id="result">tip for employees: </h2>
+
+    <script>
+
+        function calculate() {
+
+            const num1 = Number(document.getElementById("num1").value);
+            const num2 = Number(document.getElementById("num2").value);
+            const operator = document.getElementById("operator").value;
+
+            let answer;
+
+            else if (operator === "/") {
+                if (num2 === 0) {
+                    answer = "Cannot divide by zero";
+                } else {
+                    answer = num1 / num2;
+                }
+            }
+
+            document.getElementById("result").textContent = "tip for employees " + answer;
+
+        }
+
+    </script>
+
+</body>
+</html>
